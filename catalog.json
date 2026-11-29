@@ -2,6 +2,22 @@
  "schema_version": 1,
  "apps": [
   {
+   "id": "app-dopaminetv-apk",
+   "name": "DopamineTV",
+   "version": 1,
+   "added_date": "2026-11-29",
+   "apk_filename": "DopamineTV.apk",
+   "categories": [
+    "TV Digital"
+   ],
+   "category": "TV Digital",
+   "apk_url": "https://raw.githubusercontent.com/bedjoejr/appstore/main/apks/DopamineTV.apk",
+   "logo": "",
+   "description": "",
+   "author": "",
+   "admin_only": false
+  },
+  {
    "id": "app-rbtv-v3-0-324-apk",
    "name": "RBTV v3.0.324",
    "version": 1,
