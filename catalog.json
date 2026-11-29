@@ -17,8 +17,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.aktv.jo",
-   "version_name": "3.2.6",
-   "version_code": 4
+   "version_code": 4,
+   "version_name": "3.2.6"
   },
   {
    "id": "app-bittv-v2-1-8-alpha-apk",
@@ -36,8 +36,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.live_streaming_tv.online_tv",
-   "version_name": "2.1.8-alpha",
-   "version_code": 62
+   "version_code": 62,
+   "version_name": "2.1.8-alpha"
   },
   {
    "id": "app-david-tv-1-0-3-apk",
@@ -55,8 +55,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.davidtv.prb",
-   "version_name": "1.0.3",
-   "version_code": 103
+   "version_code": 103,
+   "version_name": "1.0.3"
   },
   {
    "id": "app-dopaminetv-apk",
@@ -93,8 +93,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.dopaminetv",
-   "version_name": "1.0.9",
-   "version_code": 13
+   "version_code": 13,
+   "version_name": "1.0.9"
   },
   {
    "id": "app-faaetv-v-1-26-22-apk",
@@ -112,8 +112,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.faae.faaetv",
-   "version_name": "1.26.22",
-   "version_code": 22
+   "version_code": 22,
+   "version_name": "1.26.22"
   },
   {
    "id": "app-gvision-tv-v3-apk",
@@ -131,8 +131,8 @@
    "author": "",
    "admin_only": false,
    "package": "bayustecu.gvision.v3",
-   "version_name": "3",
-   "version_code": 83
+   "version_code": 83,
+   "version_name": "3"
   },
   {
    "id": "app-home-tv-apk",
@@ -150,8 +150,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.xcitv.pro",
-   "version_name": "2",
-   "version_code": 1
+   "version_code": 1,
+   "version_name": "2"
   },
   {
    "id": "app-pentroniktv-1-2-apk",
@@ -169,8 +169,8 @@
    "author": "",
    "admin_only": false,
    "package": "net.pentronikTV.tv",
-   "version_name": "1.2",
-   "version_code": 22
+   "version_code": 22,
+   "version_name": "1.2"
   },
   {
    "id": "app-2-6-apk",
@@ -188,8 +188,8 @@
    "author": "",
    "admin_only": false,
    "package": "sedakhtv.my.id",
-   "version_name": "2.6",
-   "version_code": 543
+   "version_code": 543,
+   "version_name": "2.6"
   },
   {
    "id": "app-sky-tv-55-apk",
@@ -207,8 +207,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.skytv.santuy",
-   "version_name": "55",
-   "version_code": 541
+   "version_code": 541,
+   "version_name": "55"
   },
   {
    "id": "app-sriwijaya-tv-4-0-apk",
@@ -226,8 +226,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.sriwijaya.tv",
-   "version_name": "4.0",
-   "version_code": 541
+   "version_code": 541,
+   "version_name": "4.0"
   },
   {
    "id": "app-tivora-apk",
@@ -264,8 +264,8 @@
    "author": "",
    "admin_only": false,
    "package": "net.zalfa.tv",
-   "version_name": "34.0",
-   "version_code": 340
+   "version_code": 340,
+   "version_name": "34.0"
   },
   {
    "id": "app-loktv-apk",
@@ -302,8 +302,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.rmedia.rplayer",
-   "version_name": "2.0.20",
-   "version_code": 39
+   "version_code": 39,
+   "version_name": "2.0.20"
   },
   {
    "id": "app-playfy-tv-v1-7-apk",
@@ -321,8 +321,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.playfy.tv",
-   "version_name": "1.7",
-   "version_code": 8
+   "version_code": 8,
+   "version_name": "1.7"
   },
   {
    "id": "app-rbtv-apk",
