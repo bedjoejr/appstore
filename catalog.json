@@ -1,0 +1,37 @@
+{
+ "schema_version": 1,
+ "apps": [
+  {
+   "id": "app-rbtv-v3-0-324-apk",
+   "name": "RBTV v3.0.324",
+   "version": 1,
+   "added_date": "2026-11-29",
+   "apk_filename": "RBTV v3.0.324.apk",
+   "categories": [
+    "Lainnya"
+   ],
+   "category": "Lainnya",
+   "apk_url": "https://raw.githubusercontent.com/bedjoejr/appstore/main/apks/RBTV%20v3.0.324.apk",
+   "logo": "",
+   "description": "",
+   "author": "",
+   "admin_only": false
+  },
+  {
+   "id": "app-tivora-v1-3-apk",
+   "name": "TIVORA V1.3",
+   "version": 1,
+   "added_date": "2026-11-29",
+   "apk_filename": "TIVORA V1.3.apk",
+   "categories": [
+    "Lainnya"
+   ],
+   "category": "Lainnya",
+   "apk_url": "https://raw.githubusercontent.com/bedjoejr/appstore/main/apks/TIVORA%20V1.3.apk",
+   "logo": "",
+   "description": "",
+   "author": "",
+   "admin_only": false
+  }
+ ]
+}
