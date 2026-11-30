@@ -283,8 +283,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.community.mbox.tv",
-   "version_name": "1.1.10.0901.03",
-   "version_code": 50040016
+   "version_code": 50040016,
+   "version_name": "1.1.10.0901.03"
   },
   {
    "id": "app-loktv-apk",
