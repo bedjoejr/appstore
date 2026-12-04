@@ -283,8 +283,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.anyfilm.app",
-   "version_name": "4.7",
-   "version_code": 12
+   "version_code": 12,
+   "version_name": "4.7"
   },
   {
    "id": "app-moviezone-apk",
