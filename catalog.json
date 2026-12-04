@@ -283,8 +283,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.anyfilm.app",
-   "version_name": "4.7",
-   "version_code": 12
+   "version_code": 12,
+   "version_name": "4.7"
   },
   {
    "id": "app-moviezone-apk",
@@ -302,8 +302,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.kotakawan.app",
-   "version_name": "1.0.0",
-   "version_code": 1
+   "version_code": 1,
+   "version_name": "1.0.0"
   },
   {
    "id": "app-lk21-noads-apk",
