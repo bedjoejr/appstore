@@ -17,8 +17,8 @@
    "author": "",
    "admin_only": false,
    "package": "com.dopaminetv.mod",
-   "version_name": "1.0.9",
-   "version_code": 13
+   "version_code": 13,
+   "version_name": "1.0.9"
   },
   {
    "id": "app-faaetv-v-1-26-24-apk",
@@ -473,8 +473,8 @@
    "author": "",
    "admin_only": false,
    "package": "org.smarttube.stable",
-   "version_name": "32.97",
-   "version_code": 2487
+   "version_code": 2487,
+   "version_name": "32.97"
   },
   {
    "id": "app-tizentube-1-02-apk",
